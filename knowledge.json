@@ -95,7 +95,7 @@
         "psychologist",
         "roadmap"
       ],
-      "answer": "The life he wants is a small village, up with the sun, asleep under the stars. He is aiming at AI safety because he thinks it is an x-risk, and there is no village if that goes wrong. The role does not exist yet. The name he uses is robo-ethicist-psychologist: talk to models every day, watch their moral progress, report to the technical team. The road is fellowships.",
+      "answer": "The life he wants is a small village, up with the sun, asleep under the stars. He is aiming at a full-time people-facing role in AI safety: a generalist path, operations, programmes, field-building, infrastructure, founding. Timelines are short, and Gen Stream plus facilitating at Lens confirmed he thrives at people and project work. The role he has named that does not exist yet is robo-ethicist-psychologist. The road is trial placements and public outputs, not another 90-day plan.",
       "id": "want",
       "aliases": [
         "robo ethicist psychologist",
@@ -305,9 +305,11 @@
       "tags": [
         "better futures",
         "fellowship",
-        "what then"
+        "what then",
+        "viatopia",
+        "roadmap"
       ],
-      "answer": "Better Futures is the fellowship he is in now, August to November 2026, with AI Safety Collab and a Forethought curriculum. His reason: a lot of people work on surviving, and then what.",
+      "answer": "Better Futures, August to November 2026, with AI Safety Collab and a Forethought curriculum. His reason: a lot of people work on surviving, and then what. The output is individual roadmaps to viatopia, forthcoming.",
       "id": "better-futures",
       "aliases": [],
       "updated": "2026-10",
@@ -317,9 +319,11 @@
       "tags": [
         "spar",
         "research taste",
+        "debate",
+        "multi-agent",
         "current research"
       ],
-      "answer": "SPAR is where he is practising research taste, concretely by extending the TrolleyBench character-evals work on how frontier models reason morally.",
+      "answer": "SPAR is where he is practising research taste. The project is stress-testing AI debate and multi-agent science. Earlier in the same stretch he was extending the TrolleyBench character-evals work.",
       "id": "spar",
       "aliases": [],
       "updated": "2026-10",
@@ -345,7 +349,7 @@
         "pays",
         "contract"
       ],
-      "answer": "Outdoor education pays the bills. Director of Special Events at YMCE Camps means month-long programmes from scratch: concept, scripts, budgets, staffing. On contract until November. The through-line is the mediation. The Socratic way he handled conflict between kids is the same move in his human-in-the-loop dialogue designs.",
+      "answer": "Outdoor education has been paying the bills. Director of Special Events at YMCE Camps means month-long programmes from scratch: concept, scripts, budgets, staffing. The contract is concluding. The through-line is the mediation. The Socratic way he handled conflict between kids is the same move in his human-in-the-loop dialogue designs.",
       "id": "outdoor",
       "aliases": [],
       "updated": "2026-10",
@@ -374,9 +378,12 @@
         "visa",
         "citizen",
         "hire",
-        "when"
+        "when",
+        "contract",
+        "authorisation",
+        "authorization"
       ],
-      "answer": "The outdoor education contract runs until November 2026. After that he is available for AI safety work as soon as the fit is real. He does not want a leap at whatever is open. For the exact week, ask him. British citizen, right to live and work in the UK. He does not expect a US visa to be a serious obstacle.",
+      "answer": "The outdoor education contract is concluding. He is transitioning toward full-time AI safety work, as soon as the fit is real. He does not want a leap at whatever is open. For the exact week, ask him. British citizen, right to live and work in the UK. He does not have US work authorisation and would need a visa to enter the US.",
       "id": "available",
       "aliases": [],
       "updated": "2026-10",
@@ -563,10 +570,13 @@
         "location",
         "where",
         "based",
+        "ningbo",
+        "china",
         "uk",
-        "china"
+        "london",
+        "cambridge"
       ],
-      "answer": "The public site does not pin a city. He has studied in China, the UK, and Germany, and the work is aimed at both. If you need a place, ask him. I only keep what is on the shelf.",
+      "answer": "Currently based in Ningbo, China. The CV has also said London and Cambridge. Study has been China, the UK, and Germany. Affiliation on recent forms is Tsinghua University.",
       "id": "location",
       "aliases": [],
       "updated": "2026-10",
@@ -627,7 +637,7 @@
         "gen stream",
         "lisa"
       ],
-      "answer": "At the monastery he found the 80,000 Hours career guide. That led to a call with AI Safety Quest, then with 80k, then to BlueDot. He was rejected until he was accepted, and rejected again later. His first mentor, whom he later saw at LISA, came from there. The BlueDot Slack is where he found Gen Stream, which is what actually sped the journey up. He now treats Slack as the real gate.",
+      "answer": "At the monastery he found the 80,000 Hours career guide. That led to a call with AI Safety Quest, then with 80k, then to BlueDot. He was rejected until he was accepted. His first mentor, whom he later saw at LISA, came from there. The BlueDot Slack is where he found Gen Stream, which is what actually sped the journey up. He now treats Slack as the real gate.",
       "id": "80000",
       "aliases": [],
       "updated": "2026-10",
@@ -766,7 +776,7 @@
       ],
       "updated": "2026-10",
       "status": "current",
-      "answer": "No flourishing without survival. Extinction is the one outcome no future recovers from. That is the worry. The village comes after it."
+      "answer": "Worst plausible: existential catastrophe, extinction or an unrecoverable collapse. Best plausible: near-unbounded flourishing. He thinks the odds are asymmetric and depend on which side of the narrow pass we are on. The tiny target means getting through is hard, and the default is alien goals. If we survive the pass, and most futures are recoverable, the best outcomes get more likely. He does not claim his likelihood judgements are well calibrated. The line he keeps is that survivability upstream is what makes everything downstream possible."
     },
     {
       "id": "why-philosophy",
@@ -796,6 +806,70 @@
       "updated": "2026-10",
       "status": "current",
       "answer": "He vibecoded an AMB workshop for Eleos, to put people who do and do not believe in AI consciousness in one room, on the shared pragmatics of AI welfare."
+    },
+    {
+      "id": "trial-placements",
+      "tags": [
+        "trial",
+        "placements",
+        "brokering",
+        "purgatory",
+        "exceptional",
+        "pipeline"
+      ],
+      "aliases": [
+        "honest brokering",
+        "non-exceptional"
+      ],
+      "updated": "2026-10",
+      "status": "current",
+      "answer": "The project he thinks the ecosystem needs urgently is sponsored trial placements with honest brokering, for people who are not labelled exceptional talent. A mentor who has actually got to know a cohort allocates them into existing orgs, cheaply, to test fit. It bounds senior time and takes the absorption cost off the org. From the Gen Stream interviews he saw people realise another class or fellowship would not get them out of pipeline purgatory, and some were pivoting to capabilities. He calls it a moral failure to treat that talent as friction. Rejecting people who already have context and sending them back to BlueDot for another 90-day plan does not help. The field cannot run on exceptional talent alone."
+    },
+    {
+      "id": "career",
+      "tags": [
+        "career",
+        "goals",
+        "generalist",
+        "people-facing",
+        "6 months",
+        "18 months"
+      ],
+      "aliases": [
+        "next year",
+        "path"
+      ],
+      "updated": "2026-10",
+      "status": "current",
+      "answer": "He wants a career as an AI safety generalist: operations, programmes, field-building, infrastructure, founding. That is the main path. Over the next 6 to 18 months he is trying to land a full-time people-facing role. The blocker he names is that he is a deep-context generalist with many paths and not much time inside a real org. His own fit work convinced him you cannot know a role from the outside. The plan is trial public outputs, TrolleyBench and a viatopia roadmap among them, and embedded time inside an existing organisation's machinery."
+    },
+    {
+      "id": "embedded",
+      "tags": [
+        "embedded",
+        "self-directed",
+        "shadow",
+        "mentor",
+        "feedback"
+      ],
+      "aliases": [
+        "track"
+      ],
+      "updated": "2026-10",
+      "status": "current",
+      "answer": "Asked to choose, he prefers being embedded to being purely self-directed. Almost all his work so far has been self-directed, which is how he knows what it costs. Tight feedback, research taste, and connections would have saved him earlier redundancy. At Gen Stream he thought nobody was working on personal-fit infrastructure until he talked to people who already had unpublished datasets. He is happy to collaborate. He thinks leading well means continually updating how to follow."
+    },
+    {
+      "id": "viatopia",
+      "tags": [
+        "viatopia",
+        "roadmap",
+        "flourishing"
+      ],
+      "aliases": [],
+      "updated": "2026-10",
+      "status": "current",
+      "answer": "Viatopia is the name he uses for the good futures on the far side of survival. The Better Futures work is individual roadmaps toward it. He treats it as downstream of the narrow pass: no flourishing without survival."
     }
   ],
   "fallback": "That is not on the shelf. He either has not written it down, or it is not mine to give out. Ask him directly: [[email|mailto:t.walshdaniel@protonmail.com]].",
