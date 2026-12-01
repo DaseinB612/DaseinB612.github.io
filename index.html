@@ -872,8 +872,8 @@ function priority(q) {
   return null;
 }
 function infer(q) {
-  const first = priority(q);
-  if (first) return first;
+  const routed = priority(q);
+  if (routed) return routed;
   const stopped = refuse(q);
   if (stopped) return stopped;
   const s = q.toLowerCase().replace(/[^a-z\s']/g, "").replace(/\s+/g, " ").trim();
