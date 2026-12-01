@@ -870,8 +870,489 @@
       "updated": "2026-10",
       "status": "current",
       "answer": "Viatopia is the name he uses for the good futures on the far side of survival. The Better Futures work is individual roadmaps toward it. He treats it as downstream of the narrow pass: no flourishing without survival."
+    },
+    {
+      "id": "friendship",
+      "tags": [
+        "friend",
+        "friendship",
+        "friends",
+        "killua",
+        "gon",
+        "yukine",
+        "yato"
+      ],
+      "aliases": [
+        "best friend"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "A friend has his back on a bad day, even if that is just sitting on a call in silence. They do not have to come to the movie. Friends keep their own lives. The picture he reaches for is Killua and Gon. Yukine and Yato are the second."
+    },
+    {
+      "id": "updates",
+      "tags": [
+        "opinion",
+        "take",
+        "convinced",
+        "update",
+        "mind",
+        "pizza",
+        "pineapple"
+      ],
+      "aliases": [
+        "controversial"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He updates. A sound argument changes the take. He does not police other people's preferences. On pizza, toppings do not define it. Pineapple is the eater's problem."
+    },
+    {
+      "id": "care",
+      "tags": [
+        "care",
+        "show",
+        "text",
+        "christmas",
+        "awkward"
+      ],
+      "aliases": [
+        "love language"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He is awkward about showing it. If he is not avoiding you, the odds are he cares. He may not text on Christmas. You are still on his mind."
+    },
+    {
+      "id": "ideal-day",
+      "tags": [
+        "sunday",
+        "ideal day",
+        "morning",
+        "picnic",
+        "routine"
+      ],
+      "aliases": [
+        "perfect day",
+        "weekend"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He does not live for the weekend. An ideal day is a natural wake, a lazy morning, and wanting the day rather than dreading it. A walk. The list from the night before. Lunch is a picnic or somewhere new. Afternoon is a sport or some other activity, so the brain works in the background until something pops. Deep work on an intellectual pursuit or a hobby. Evening is a movie, dancing, board games, or whatever turns up."
+    },
+    {
+      "id": "travel",
+      "tags": [
+        "travel",
+        "trip",
+        "kino",
+        "plan",
+        "wing",
+        "tourist"
+      ],
+      "aliases": [
+        "holiday",
+        "vacation"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "The ideal is Kino's Journey. Not the destination and not the road. The companion. Not staying long, so there is urgency. Watching, including the places that are not attractions: the alley where locals eat, the thing set into the wall."
+    },
+    {
+      "id": "joy",
+      "tags": [
+        "joy",
+        "blanket",
+        "snow",
+        "small",
+        "everyday"
+      ],
+      "aliases": [
+        "happy",
+        "little thing"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "A warm blanket on a cold night, better if it is snowing."
+    },
+    {
+      "id": "childhood",
+      "tags": [
+        "child",
+        "childhood",
+        "kid",
+        "used to",
+        "cartoons",
+        "park"
+      ],
+      "aliases": [
+        "inner child"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He did not stop. Eating, television, the park, amusement parks, cartoons. The childhood things are still in the week."
+    },
+    {
+      "id": "alive",
+      "tags": [
+        "alive",
+        "ikigai",
+        "purpose",
+        "kids",
+        "campfire",
+        "introvert"
+      ],
+      "aliases": [
+        "feel alive",
+        "what he likes"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He wants the overlap of four things: a contribution he thinks is worth it, pay so it is not volunteering, something he is actually good at, and something he likes. He does not know the intersection yet. People-facing work is the bet, which he finds ironic. He is awkward with adults and easy with kids. The outdoor job is the current proof. The logistics are a nightmare. The part he loves is a cabin of kids, a campfire, nonsense and bad jokes."
+    },
+    {
+      "id": "beliefs",
+      "tags": [
+        "believe",
+        "belief",
+        "santa",
+        "mind",
+        "changed",
+        "stack"
+      ],
+      "aliases": [
+        "used to believe"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He stacks beliefs more than he drops them. Santa stays, not the shop version, the spirit of Saint Nicholas. What he updates is practice. Whether a method works, compute verification among them. The older layer is still there."
+    },
+    {
+      "id": "alcohol",
+      "tags": [
+        "alcohol",
+        "drink",
+        "beer",
+        "wine",
+        "sober"
+      ],
+      "aliases": [
+        "drunk"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He has never drunk alcohol. Not a religious rule, though growing up in Islamic countries is part of the background. It is expensive, it is a drug, and he does not trust himself to like it and then stop. He controls the environment instead. It also smells bad."
+    },
+    {
+      "id": "waste",
+      "tags": [
+        "lesson",
+        "hardest",
+        "savour",
+        "waste",
+        "moment",
+        "youth"
+      ],
+      "aliases": [
+        "regret"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "The hardest lesson: you have to be allowed to waste a life in order to enjoy it. People told him to savour the moment. He spent the best parts of his youth trying to enjoy them, and hated them for it. Humanity needs mistakes, and waste."
+    },
+    {
+      "id": "decisions",
+      "tags": [
+        "decision",
+        "advice",
+        "coin",
+        "occams",
+        "luck",
+        "ask"
+      ],
+      "aliases": [
+        "who he asks"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "Real decisions he makes himself. It is his life and his money. For a bind, even an ice-cream flavour, he flips a coin. If the result twists his gut, he wanted the other one. He wrote a paper on this, Occam's Razor Luck."
+    },
+    {
+      "id": "grateful",
+      "tags": [
+        "grateful",
+        "gratitude",
+        "health",
+        "thankful"
+      ],
+      "aliases": [],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He is most grateful for the life as it is. Not perfect. No severe disability, and relatively good health. That is the floor he does not take for granted."
+    },
+    {
+      "id": "hope",
+      "tags": [
+        "hope",
+        "alive",
+        "end",
+        "dead"
+      ],
+      "aliases": [],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "As long as he is not dead, it is not the end. That is the hope. Not a plan."
+    },
+    {
+      "id": "role-model",
+      "tags": [
+        "role model",
+        "look up",
+        "younger",
+        "regret"
+      ],
+      "aliases": [
+        "hero"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "No fixed role model. Who he looks up to changes. The test is whether his younger self would be disappointed. He tries to decide so that person would not be."
+    },
+    {
+      "id": "change",
+      "tags": [
+        "change",
+        "younger",
+        "regret",
+        "self"
+      ],
+      "aliases": [
+        "wish"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "If he could change one thing, he would be younger."
+    },
+    {
+      "id": "music",
+      "tags": [
+        "music",
+        "concert",
+        "dance",
+        "listen"
+      ],
+      "aliases": [
+        "song"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He does not really listen to music. No concert has stuck. He dances anyway. He knows that is an odd combination."
+    },
+    {
+      "id": "guitar",
+      "tags": [
+        "guitar",
+        "hobby",
+        "campfire",
+        "music",
+        "learn"
+      ],
+      "aliases": [
+        "instrument"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He keeps returning to the guitar and never has the time, so each return starts fresh. The want is to play something spontaneous at a campfire."
+    },
+    {
+      "id": "appalachian",
+      "tags": [
+        "bucket",
+        "appalachian",
+        "trail",
+        "hike",
+        "walk"
+      ],
+      "aliases": [
+        "at"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He wants to walk the Appalachian Trail. That is the concrete want for the next couple of years."
+    },
+    {
+      "id": "dance-teacher",
+      "tags": [
+        "kindness",
+        "dance",
+        "teacher",
+        "stranger",
+        "toilet",
+        "handout"
+      ],
+      "aliases": [
+        "favour"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He could not afford dance classes. The teacher offered him the toilets as payment. He was bad at it. The teacher knew he would not take a handout, so the job was partly a fiction. He did try."
+    },
+    {
+      "id": "guinness",
+      "tags": [
+        "guinness",
+        "record",
+        "mural",
+        "2008",
+        "surprising"
+      ],
+      "aliases": [
+        "world record"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He is in the 2008 Guinness Book, for helping paint the world's largest mural. He does not think it is exciting."
+    },
+    {
+      "id": "sleep",
+      "tags": [
+        "sleep",
+        "night",
+        "insomnia",
+        "bed",
+        "schedule"
+      ],
+      "aliases": [
+        "keeps him up"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "Nothing keeps him up. He aims for 22:30 and is often out by 22:17, mid-page, even in a book he is enjoying."
+    },
+    {
+      "id": "aliens",
+      "tags": [
+        "aliens",
+        "extraterrestrial",
+        "ufo",
+        "multiverse"
+      ],
+      "aliases": [
+        "et"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "Yes. A multiverse without them would be boring."
+    },
+    {
+      "id": "expert",
+      "tags": [
+        "expert",
+        "skill",
+        "overnight",
+        "god"
+      ],
+      "aliases": [
+        "instant"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "Asked what he would be an expert in overnight, he said becoming a god. He allows it may be a loophole."
+    },
+    {
+      "id": "hitchhike",
+      "tags": [
+        "travel",
+        "hitchhike",
+        "portugal",
+        "spain",
+        "motorway",
+        "disaster"
+      ],
+      "aliases": [
+        "backpack"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "At 17 he hitchhiked the south coast from Portugal to Spain. Back in the UK he tried the same method. Walking the motorway is illegal. That was the lesson."
+    },
+    {
+      "id": "one-meal",
+      "tags": [
+        "meal",
+        "bagel",
+        "food",
+        "forever",
+        "eat"
+      ],
+      "aliases": [
+        "last meal",
+        "one food"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "One meal forever would have to come apart. An everything bagel. Some days the bagel, some days the egg, some days a mix. It has to be everything."
+    },
+    {
+      "id": "proud",
+      "tags": [
+        "proud",
+        "pride",
+        "best",
+        "try"
+      ],
+      "aliases": [
+        "achievement"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "What he is most proud of is that he tries his best every day."
+    },
+    {
+      "id": "sugar",
+      "tags": [
+        "sugar",
+        "habit",
+        "addiction",
+        "sweet",
+        "break"
+      ],
+      "aliases": [],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "He is trying to break a sugar habit."
+    },
+    {
+      "id": "inspired",
+      "tags": [
+        "inspired",
+        "walk",
+        "swim",
+        "bike",
+        "inspiration"
+      ],
+      "aliases": [
+        "ideas"
+      ],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "Inspiration is a slow thing. A walk, a swim, a bike ride."
+    },
+    {
+      "id": "childlike",
+      "tags": [
+        "childlike",
+        "inner child",
+        "kids",
+        "outdoor",
+        "play"
+      ],
+      "aliases": [],
+      "updated": "2026-12",
+      "status": "current",
+      "answer": "Other children. He is most childlike in the outdoor job, with a cabin of kids. He cannot always be that."
     }
   ],
   "fallback": "That is not on the shelf. He either has not written it down, or it is not mine to give out. Ask him directly: [[email|mailto:t.walshdaniel@protonmail.com]].",
-  "updated": "2026-10"
+  "updated": "2026-12"
 }
