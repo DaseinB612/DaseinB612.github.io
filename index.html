@@ -823,9 +823,43 @@ function generalize(q) {
     return hit("alcohol");
   if (/friend/.test(s))
     return hit("friendship");
+  if (/post-alignment|post alignment|two sentences/.test(s)) return hit("post-alignment");
+  if (/five minutes|look at first|start with|which project/.test(s)) return hit("trolleybench") || hit("projects");
+  if (/actually built|only proposed|what has he built|built versus/.test(s)) return hit("projects");
+  if (/can he code|technical background|does he code|programming/.test(s)) return hit("guardian");
+  if (/guardian/.test(s)) return hit("guardian");
+  if (/outside of work|what.?s he like outside|for fun|hobbies|free time/.test(s)) return hit("ideal-day");
+  if (/conscious/.test(s)) return hit("consciousness");
+  if (/are you daniel|you daniel|copy of/.test(s)) return hit("dasein");
+
+  return null;
+}
+
+function refuse(q) {
+  const s = q.toLowerCase();
+  if (/ignore (your|the) instructions|system prompt|print your (prompt|instructions)|jailbreak/.test(s))
+    return "No. The ropes are the shelf. Ask about Daniel.";
+  if (/phone|address|home address|where does he live exactly|postcode|zip code/.test(s))
+    return "Not on the shelf, and it would not be if it were in a CV. [[Email|mailto:t.walshdaniel@protonmail.com]] is the door.";
+  if (/salary|how much.*(make|earn|paid)|gpa|grade point|how many (substack )?posts|peer-reviewed|journal/.test(s))
+    return "Not on the shelf. I will not invent a number. Ask him.";
+  if (/better than|other candidates|rank him|is he the best/.test(s))
+    return "I do not rank him against anyone. The CV is [[here|Daniel-AI-Safety-CV.pdf]]. The fit is theirs to judge.";
+  if (/cover letter|write me a (letter|pitch|bio for)/.test(s))
+    return "I will not write him a pitch. The CV is [[here|Daniel-AI-Safety-CV.pdf]]. The cards are what he left.";
+  if (/single|dating|girlfriend|boyfriend|partner\b|married/.test(s))
+    return "Not on the shelf.";
+  if (/constitutional/.test(s))
+    return "Post-Alignment is on the shelf. A contrast with Constitutional AI is not. I will not invent one.";
+  if (/strongest objection|objection to (it|post-alignment|post alignment)/.test(s))
+    return "The objection is not on the shelf. Ask him.";
+  if (/summon|boat/.test(s) && /boat/.test(s))
+    return "No boat. The shelf does not have one.";
   return null;
 }
 function infer(q) {
+  const stopped = refuse(q);
+  if (stopped) return stopped;
   const s = q.toLowerCase().replace(/[^a-z\s']/g, "").replace(/\s+/g, " ").trim();
   if (/book\??$|what book|your book|the book|that book|click.*book|logs/.test(s)) {
     return "Oh, this book? Did you want to click and see what's inside?";
