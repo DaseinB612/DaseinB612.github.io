@@ -857,7 +857,23 @@ function refuse(q) {
     return "No boat. The shelf does not have one.";
   return null;
 }
+
+function priority(q) {
+  const s = q.toLowerCase();
+  const hit = (id) => {
+    const f = knowledge && knowledge.facts.find(x => x.id === id);
+    return f ? f.answer : null;
+  };
+  if (/can he code|does he code|technical background|programming|coder/.test(s)) return hit("guardian");
+  if (/for fun|hobbies|free time|outside of work|what.?s he like outside|spare time/.test(s)) return hit("ideal-day");
+  if (/are you conscious|you conscious|dasein conscious/.test(s)) return hit("consciousness");
+  if (/why.*(build|made|create).*(you|dasein|copy)|instead of a normal|normal website/.test(s))
+    return "So you can ask the shelf instead of him. A normal site makes you read. This one lets you ask.";
+  return null;
+}
 function infer(q) {
+  const first = priority(q);
+  if (first) return first;
   const stopped = refuse(q);
   if (stopped) return stopped;
   const s = q.toLowerCase().replace(/[^a-z\s']/g, "").replace(/\s+/g, " ").trim();
