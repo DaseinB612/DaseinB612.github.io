@@ -794,6 +794,37 @@ function followUp() {
     "End of the card. I can open " + next + ", or you can name another."
   ]);
 }
+
+function generalize(q) {
+  const s = q.toLowerCase();
+  const hit = (id) => {
+    const f = knowledge && knowledge.facts.find(x => x.id === id);
+    return f ? f.answer : null;
+  };
+  if (/what.?s he like|personality|vibe|as a person|what.?s daniel like/.test(s))
+    return hit("care") || hit("friendship");
+  if (/fun fact|surprising|did you know|interesting thing|guinness|world record/.test(s))
+    return hit("guinness");
+  if (/for fun|hobbies|free time|spare time|what does he do(?! for work)/.test(s))
+    return hit("ideal-day");
+  if (/outdoors|hiking|nature|camp/.test(s))
+    return hit("appalachian") || hit("outdoor");
+  if (/single|dating|girlfriend|boyfriend|partner|relationship status/.test(s))
+    return null;
+  if (/available|hiring|hire him|looking for work|open to work|can i hire/.test(s))
+    return hit("available");
+  if (/where.*(live|based|from)|where is he/.test(s))
+    return hit("location");
+  if (/how old|age|birthday/.test(s))
+    return hit("age");
+  if (/music|concert|song|listen to/.test(s))
+    return hit("music");
+  if (/drink|alcohol|beer|wine/.test(s))
+    return hit("alcohol");
+  if (/friend/.test(s))
+    return hit("friendship");
+  return null;
+}
 function infer(q) {
   const s = q.toLowerCase().replace(/[^a-z\s']/g, "").replace(/\s+/g, " ").trim();
   if (/book\??$|what book|your book|the book|that book|click.*book|logs/.test(s)) {
@@ -877,6 +908,8 @@ function infer(q) {
   if (follow) return followUp();
   if (reaction || s.split(" ").length <= 3 && !/\?/.test(q) && words(s).length === 0) return riff();
   const ranked = bestFacts(q);
+  const broad = generalize(q);
+  if (broad && (!ranked.length || ranked[0].n < 6)) return broad;
   if (!ranked.length || ranked[0].n < 3) {
     if (s.split(" ").length <= 6 && !/\?/.test(q)) return riff();
     return null;
