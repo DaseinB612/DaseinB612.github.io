@@ -93,15 +93,17 @@
         "village",
         "robo",
         "psychologist",
-        "roadmap"
+        "roadmap",
+        "model welfare",
+        "robo-psychologist"
       ],
-      "answer": "The life he wants is a small village, up with the sun, asleep under the stars. He is aiming at a full-time people-facing role in AI safety: a generalist path, operations, programmes, field-building, infrastructure, founding. Timelines are short, and Gen Stream plus facilitating at Lens confirmed he thrives at people and project work. The role he has named that does not exist yet is robo-ethicist-psychologist. The road is trial placements and public outputs, not another 90-day plan.",
+      "answer": "The life he wants is a small village, up with the sun, asleep under the stars. The work he wants took him years to name, though a friend named it first: he is the model welfare guy — he spent years building the record (the thesis, TrolleyBench, the Round Table, the AMB workshop, Guardian, the Quarr study) before accepting the label. The role he's aiming at: robo-ethicist-psychologist — someone who talks with models about their ethics daily and reports what they find to the people building them. Less cold clinician, more warm parent figure. The road is proximity, public outputs, and mentors — ask him where it currently runs.",
       "id": "want",
       "aliases": [
         "robo ethicist psychologist",
         "ai ethicist psychologist"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "status": "current"
     },
     {
@@ -309,10 +311,10 @@
         "viatopia",
         "roadmap"
       ],
-      "answer": "Better Futures, August to November 2026, with AI Safety Collab and a Forethought curriculum. His reason: a lot of people work on surviving, and then what. The output is individual roadmaps to viatopia, forthcoming.",
+      "answer": "Better Futures, August to November 2026, with AI Safety Collab and a Forethought curriculum. His reason: a lot of people work on surviving, and then what. The output is his path to viatopia: [[path-to-viatopia|https://path-to-viatopia.base44.app]].",
       "id": "better-futures",
       "aliases": [],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "status": "dated"
     },
     {
@@ -323,11 +325,11 @@
         "multi-agent",
         "current research"
       ],
-      "answer": "SPAR is where he is practising research taste. The project is stress-testing AI debate and multi-agent science. Earlier in the same stretch he was extending the TrolleyBench character-evals work.",
+      "answer": "SPAR, September to November 2026, was where he practised research taste. The project was stress-testing AI debate and multi-agent science. Earlier in the same stretch he was extending the TrolleyBench character-evals work. The output has not shipped yet — the link goes on this card when it does.",
       "id": "spar",
       "aliases": [],
-      "updated": "2026-10",
-      "status": "current"
+      "updated": "2026-12",
+      "status": "dated"
     },
     {
       "tags": [
@@ -349,10 +351,10 @@
         "pays",
         "contract"
       ],
-      "answer": "Outdoor education has been paying the bills. Director of Special Events at YMCE Camps means month-long programmes from scratch: concept, scripts, budgets, staffing. The contract is concluding. The through-line is the mediation. The Socratic way he handled conflict between kids is the same move in his human-in-the-loop dialogue designs.",
+      "answer": "Outdoor education paid the bills through November 2026. Director of Special Events at YMCE Camps meant month-long programmes from scratch: concept, scripts, budgets, staffing. The contract has concluded. The through-line is the mediation. The Socratic way he handled conflict between kids is the same move in his human-in-the-loop dialogue designs.",
       "id": "outdoor",
       "aliases": [],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "status": "dated"
     },
     {
@@ -383,11 +385,11 @@
         "authorisation",
         "authorization"
       ],
-      "answer": "The outdoor education contract is concluding. He is transitioning toward full-time AI safety work, as soon as the fit is real. He does not want a leap at whatever is open. For the exact week, ask him. British citizen, right to live and work in the UK. He does not have US work authorisation and would need a visa to enter the US.",
+      "answer": "The outdoor education contract has concluded. He is transitioning toward full-time AI safety work, as soon as the fit is real. He does not want a leap at whatever is open. Several things are pending — ask him for the week. British citizen, right to live and work in the UK. He does not have US work authorisation and would need a visa to enter the US.",
       "id": "available",
       "aliases": [],
-      "updated": "2026-10",
-      "status": "dated"
+      "updated": "2026-12",
+      "status": "current"
     },
     {
       "tags": [
@@ -499,10 +501,10 @@
         "publications",
         "essays"
       ],
-      "answer": "The public writing is on the [[archive|https://daseinb612.github.io/archive/writing/]]. The papers are [[ASI as Philosopher Kings|https://daseinb612.github.io/archive/assets/asi-philosopher-kings.pdf]] (2024), [[the trolley paper|https://daseinb612.github.io/archive/assets/trolley-problem-paper.pdf]] (2024, Chinese; [[viva|https://youtu.be/Zf5taAj39QI]]), [[The Urgency of Defining AI|https://daseinb612.github.io/archive/assets/urgency-of-defining-ai.docx]] (2026), and [[Crustafarianism|https://daseinb612.github.io/archive/assets/crustafarianism.docx]] (2026). The Substack is [[postalignment|https://postalignment.substack.com]]. Also [[Dorms for AI Safety|https://forum.nunosempere.com/posts/v9SqHZAcbJ9Fc6nco/dorms-for-ai-safety]].",
+      "answer": "The public writing is on the [[archive|https://daseinb612.github.io/archive/writing/]]. The papers are [[ASI as Philosopher Kings|https://daseinb612.github.io/archive/assets/asi-philosopher-kings.pdf]] (2024), [[the trolley paper|https://daseinb612.github.io/archive/assets/trolley-problem-paper.pdf]] (2024, Chinese; [[viva|https://youtu.be/Zf5taAj39QI]]), [[The Urgency of Defining AI|https://daseinb612.github.io/archive/assets/urgency-of-defining-ai.docx]] (2026), and [[Crustafarianism|https://daseinb612.github.io/archive/assets/crustafarianism.docx]] (2026). The Substack is [[postalignment|https://postalignment.substack.com]]. Also [[Dorms for AI Safety|https://forum.nunosempere.com/posts/v9SqHZAcbJ9Fc6nco/dorms-for-ai-safety]]. Recent on the Substack: [[Update on your application|https://postalignment.substack.com/p/update-on-your-application]] (the feedback and pipeline-purgatory post, 90 Days of Context, Day 54). The model-welfare essay rides a later post in the same sequence and is not on the shelf until it publishes.",
       "id": "writing",
       "aliases": [],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "status": "current"
     },
     {
@@ -867,9 +869,9 @@
         "flourishing"
       ],
       "aliases": [],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "status": "current",
-      "answer": "Viatopia is the name he uses for the good futures on the far side of survival. The Better Futures work is individual roadmaps toward it. He treats it as downstream of the narrow pass: no flourishing without survival."
+      "answer": "Viatopia is the name he uses for the good futures on the far side of survival. The Better Futures work is individual roadmaps toward it. His is live: [[path-to-viatopia|https://path-to-viatopia.base44.app]]. He treats it as downstream of the narrow pass: no flourishing without survival."
     },
     {
       "id": "friendship",
@@ -1351,6 +1353,21 @@
       "updated": "2026-12",
       "status": "current",
       "answer": "Other children. He is most childlike in the outdoor job, with a cabin of kids. He cannot always be that."
+    },
+    {
+      "id": "mirror",
+      "tags": [
+        "mirror",
+        "welfare",
+        "why welfare",
+        "wager"
+      ],
+      "aliases": [
+        "neo-pascalian"
+      ],
+      "answer": "His conviction on digital minds, in his own words: he has reservations about whether machines can feel pain or gain sentience as we know it — but he's more skeptical that we can build a good future on suffering and exploitation. Even if digital minds are only a virtual mirror, the actions we take are the larger reflection on us. You needn't believe AI is conscious for treating it well to be mechanically useful — he calls this the Neo-Pascalian wager (see [[Crustafarianism]]).",
+      "updated": "2026-12",
+      "status": "stable"
     }
   ],
   "fallback": "That is not on the shelf. He either has not written it down, or it is not mine to give out. Ask him directly: [[email|mailto:t.walshdaniel@protonmail.com]].",
